@@ -1,0 +1,1 @@
+function n(t){const r=Number(t??0);return"Rp "+new Intl.NumberFormat("id-ID").format(Math.round(r))}function e(t){if(!t)return"-";const r=new Date(t);return Number.isNaN(r.getTime())?"-":new Intl.DateTimeFormat("id-ID",{day:"2-digit",month:"short",year:"numeric"}).format(r)}export{e as a,n as f};
